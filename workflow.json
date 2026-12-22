@@ -404,11 +404,11 @@
                       "parameters":  {
                                          "model":  {
                                                        "__rl":  true,
-                                                       "value":  "claude-opus-4-5",
+                                                       "value":  "claude-opus-5-6",
                                                        "mode":  "id"
                                                    },
                                          "options":  {
-                                                         "maxTokensToSample":  2000
+                                                         "maxTokensToSample":  16000
                                                      }
                                      },
                       "id":  "1607b418-a9e1-4f1e-9901-6d0bbe4b5331",
